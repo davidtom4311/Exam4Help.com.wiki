@@ -12,7 +12,7 @@ Mostly IT candidates work hard but they lack suitable content and required direc
 
 You don’t have to take a risk regarding your exam preparation if you are getting help from ****[250-430 Dumps Questions](https://www.exam4help.com/symantec-certified-specialist-test.html)**** . You can easily go through your IT exam if you don’t give up and put required efforts. For clarification about the quality of this study material, you have access to free demo version of our work. You can easily anticipate your success with this free short version. Just check the material by yourself and then download if it seems appropriate to you. 
 
-****Experts’ Participation and Supervision ****
+****Experts’ Participation and Supervision****
 
 Experts play their role in helping you out in your preparation from 250-430 exam material. A supervisor has a close look at your preparation and corrects you where requires. Experts’ supervision instills confidence with accurate knowledge. Students have produced very attractive results under the guidance of these erudite scholars. You are taught about how to use this guide for fetching the best results. 
 
